@@ -17,6 +17,9 @@ public class DashboardPageElements {
 	@FindBy(linkText = "Add Employee")
 	public WebElement addEmployeeLink;
 	
+	@FindBy(id = "menu_pim_viewEmployeeList")
+	public WebElement employeeListLink;
+
 	public DashboardPageElements()
 	{
 		PageFactory.initElements(BaseClass.driver, this);
