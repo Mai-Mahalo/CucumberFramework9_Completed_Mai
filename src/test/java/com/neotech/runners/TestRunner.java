@@ -19,7 +19,7 @@ import io.cucumber.junit.CucumberOptions;
 		// we may set monochrome to true for better readability in the console
 		monochrome = true, // if true, it will not print the console output in color
 
-		tags = "@AddEmployee" // we can specify tags to run specific tests
+		tags = "@third" // we can specify tags to run specific tests
 
 )
 

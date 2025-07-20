@@ -43,10 +43,41 @@ public class AddEmployeeSteps extends CommonMethods {
 		String expected = "Lionel Messi";
 		String actual = personalDetailsPage.employeeFullName.getText();
 		
-		
+		//Please make sure you are importing Assert class from org.junit package
 		Assert.assertEquals("The employee name does NOT match!!!", expected, actual);
+	}
+	
+	
+	@When("user enters employee first name {string} and last name {string}")
+	public void user_enters_employee_first_name_and_last_name(String firstName, String lastName) {
+		sendText(addEmployeePage.firstName, firstName);
+		sendText(addEmployeePage.lastName, lastName);
+	}
+	
+	@Then("validate that employee {string} is added successfully")
+	public void validate_that_employee_is_added_successfully(String expectedName) {
+		waitForVisibility(personalDetailsPage.employeeFullName);
 		
+		String actualName = personalDetailsPage.employeeFullName.getText();
+		Assert.assertEquals("The employee name does NOT match!!!", expectedName, actualName);	
+	}
+
+	@When("user clicks on Create Login Details")
+	public void user_clicks_on_create_login_details() {
+		click(addEmployeePage.loginDetailsToggle);
+	}
+	
+	
+	@When("user provides credentials")
+	public void user_provides_credentials() {
+		sendText(addEmployeePage.username, "JohnDoe0001");
+		sendText(addEmployeePage.password, "JohnDoe0001!@#");
+		sendText(addEmployeePage.confirmPassword, "JohnDoe0001!@#");
 		
 	}
+
+	//Extra practice: create another scenario where you send the username and password as parameters 
+
+
 	
 }
