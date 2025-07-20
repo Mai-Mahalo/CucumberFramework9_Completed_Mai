@@ -34,5 +34,34 @@ Feature: Add Employee Feature
     And user clicks on save button
     Then validate that employee "John Doe" is added successfully
     
-    
-    
+    @scenarioOutline
+  Scenario Outline: Adding multiple employees with Scenario Outline
+  	When user enters employee "<FirstName>", "<MiddleName>", and "<LastName>"
+    And user selects a location "<Location>"
+    And user clicks on save button
+    Then validate that employee "<FirstName>" and "<LastName>" is added successfully
+
+    Examples:
+	|FirstName	|MiddleName	|LastName	|Location							|
+	|John	 	|R.			|Doe		|New York Sales Office				|
+	|Jane		|H.			|Doe		|Chinese Development Center			|
+	|Jack 		|B.			|Doe		|South African Development Center	| 		
+	
+	
+	@usingDataTable
+	Scenario: Adding multiple employees with DataTable
+	 	When user enters employee details and clicks on save and validates it is added
+	 		|FirstName	|MiddleName	|LastName	|
+	 		|John 		|R.			|Doe		|
+	 		|Jane		|H.			|Doe		|
+	 		|Jack		|B.			|Doe		|
+	 		
+	 		
+	 		
+	 		
+	 		
+	 		
+	 		
+	 		
+	 		
+	
