@@ -2,7 +2,7 @@
 Feature: Add Employee With Personal Details
 
   Background: 
-    Given user is logged in with valid credentials
+    Given The user is logged in with valid credentials
     And user navigates to AddEmployee page
 
   @HW4 @regression

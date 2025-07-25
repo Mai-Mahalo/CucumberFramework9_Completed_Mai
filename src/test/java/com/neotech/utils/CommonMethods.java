@@ -373,4 +373,19 @@ public class CommonMethods extends PageInitializer {
 		return sdf.format(date);
 	}
 
+	/**
+	 * This method clicks on the element in the list that matches the value
+	 * 
+	 * @param list
+	 * @param value
+	 */
+	public static void clickOnElement(List<WebElement> list, String value) {
+		for (WebElement option : list) {
+			if (option.getText().equalsIgnoreCase(value)) {
+				option.click();
+				break;
+			}
+		}
+	}
+
 }
