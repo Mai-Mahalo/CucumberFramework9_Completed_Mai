@@ -342,10 +342,11 @@ public class CommonMethods extends PageInitializer {
 	 * 
 	 * @param fileName
 	 */
-	public static String takeScreenshot(String fileName)
+	public static byte[] takeScreenshot(String fileName)
 	{
 		TakesScreenshot ts = (TakesScreenshot) driver;
 		
+		// saving the screenshot in a file IS NOT NEEDED anymore
 		File source = ts.getScreenshotAs(OutputType.FILE);
 		
 		String destination = Constants.SCREENSHOT_FILEPATH + fileName + getTimeStamp() + ".png";
@@ -356,7 +357,8 @@ public class CommonMethods extends PageInitializer {
 			e.printStackTrace();
 		}
 
-		return destination;
+		byte[] image = ts.getScreenshotAs(OutputType.BYTES);
+		return image;
 	}
 	
 	/**
