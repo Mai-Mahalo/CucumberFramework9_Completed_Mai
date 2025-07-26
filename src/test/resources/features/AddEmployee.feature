@@ -57,7 +57,10 @@ Feature: Add Employee Feature
 	 		|Jack		|B.			|Doe		|
 	 		
 	 		
-	 		
+	 	
+	@excelScenario
+	Scenario: Adding multiple employees with Excel file
+        When user enters employee details from Excel file and saves it
 	 		
 	 		
 	 		

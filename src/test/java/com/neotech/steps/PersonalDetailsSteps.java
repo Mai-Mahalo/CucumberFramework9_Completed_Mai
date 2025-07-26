@@ -61,7 +61,6 @@ public class PersonalDetailsSteps extends CommonMethods {
 		// select the year
 		click(personalDetailsPage.yearInput);
 		clickOnElement(personalDetailsPage.yearOptions, year);
-		wait(2);
 
 		// select the day
 		int dayValue = Integer.parseInt(day);
