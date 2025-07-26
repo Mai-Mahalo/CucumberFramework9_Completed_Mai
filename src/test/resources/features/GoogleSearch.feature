@@ -1,7 +1,7 @@
 @GoogleSearch
 Feature: Searching in Google
 
-	@smoke
+	@smoke @menu
     Scenario: Searching for a term in Google
         Given I open the Google homepage
         When I type "Cucumber testing" into the search box

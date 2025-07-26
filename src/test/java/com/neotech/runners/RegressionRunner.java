@@ -21,7 +21,7 @@ import io.cucumber.junit.CucumberOptions;
 
 		tags = "@regression", // we can specify tags to run specific tests
 
-		plugin = { "pretty", // prints the console output in a readable format
+		plugin = { // "pretty", // prints the console output in a readable format
 				"html:target/html-report/regression.html", // generates an HTML report
 				"json:target/cucumber.json", // generates a JSON report
 		}

@@ -24,6 +24,7 @@ import io.cucumber.junit.CucumberOptions;
 		plugin = { "pretty", // prints the console output in a readable format
 				"html:target/html-report/report.html", // generates an HTML report
 				"json:target/cucumber.json", // generates a JSON report
+				"rerun:target/failed.txt" // generates a rerun file for failed tests
 		}
 
 )
